@@ -9,7 +9,7 @@ Focusing on **Computer Vision** (monocular geometric pose estimation, crowd dens
 
 ---
 
-### ◇ Featured Projects
+### Featured Projects
 
 | Project | Domain | Architecture & Methodology |
 | :--- | :--- | :--- |
@@ -18,31 +18,3 @@ Focusing on **Computer Vision** (monocular geometric pose estimation, crowd dens
 | [**SKYCity**](https://github.com/TianyaSKY/SKYCity) | Multi-Agent Simulation | A 2D tile world built with PixiJS and FastAPI, featuring autonomous NPC planning, memory retrieval, and state-machine-driven environment interaction. |
 | [**SKYOJ**](https://github.com/TianyaSKY/SKYOJ) | Online Judge & Sandbox | Multi-mode code evaluation platform (ACM / OOP / Kaggle) with network-isolated Docker execution sandbox and asynchronous Celery worker queues. |
 | [**RacingCar**](https://github.com/TianyaSKY/RacingCar) | Reinforcement Learning | Custom Gymnasium 3D racing environment with 16-dimensional observation, 9-ray obstacle sensing, and Stable-Baselines3 PPO parallel sampling. |
-
----
-
-### ◇ Technical Stack
-
-* **Languages**: `Python` · `C++` · `Java` · `TypeScript` · `SQL` · `LaTeX`
-* **Frameworks & Libs**: `PyTorch` · `OpenCV` · `FastAPI` · `Vue 3` · `React` · `Gymnasium` · `Stable-Baselines3`
-* **Infrastructure & Storage**: `Docker` · `PostgreSQL (pgvector)` · `Milvus` · `RabbitMQ` · `Redis` · `Celery`
-
----
-
-### ◇ Contribution Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TianyaSKY/TianyaSKY/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TianyaSKY/TianyaSKY/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/TianyaSKY/TianyaSKY/output/github-contribution-grid-snake.svg" width="100%">
-  </picture>
-</div>
-
-<br/>
-
----
-
-<div align="center">
-  <sub>Built with focus on computer vision algorithms and AI systems engineering · <a href="https://tianyasky.github.io/">tianyasky.github.io</a></sub>
-</div>
