@@ -8,14 +8,14 @@
 
 <br/>
 
-### 👋 About Me
+### About Me
 
 I am an undergraduate student in Computer Science and Technology at Dalian Ocean University (2023–2027).  
 My current work and interests center around **Computer Vision** (monocular geometric pose estimation, crowd density regression) and **AI Systems** (LLM multi-agent simulation, hybrid RAG pipelines, and containerized sandbox runtimes).
 
-* 🌐 **Personal Homepage**: [tianyasky.github.io](https://tianyasky.github.io/)
-* 💻 **GitHub**: [@TianyaSKY](https://github.com/TianyaSKY)
-* 📫 **Contact**: [tianyaguest@qq.com](mailto:tianyaguest@qq.com)
+* **Personal Homepage**: [tianyasky.github.io](https://tianyasky.github.io/)
+* **GitHub**: [@TianyaSKY](https://github.com/TianyaSKY)
+* **Contact**: [tianyaguest@qq.com](mailto:tianyaguest@qq.com)
 
 ---
 
@@ -23,12 +23,12 @@ My current work and interests center around **Computer Vision** (monocular geome
 
 ```text
 ┌──────────────────────────────────────────────┐  ┌──────────────────────────────────────────────┐
-│ 👁️ Computer Vision & Pose Estimation         │  │ 🤖 LLM, Multi-Agent & RAG Workflows          │
+│ Computer Vision & Pose Estimation            │  │ LLM, Multi-Agent & RAG Workflows             │
 │ • Monocular pose estimation & PnP geometry   │  │ • 2D agent world simulation & memory streams │
 │ • Mass-conserved crowd counting (YOLO-PGMD)  │  │ • Hybrid RAG: Multi-query, RRF & Rerank      │
 └──────────────────────────────────────────────┘  └──────────────────────────────────────────────┘
 ┌──────────────────────────────────────────────┐  ┌──────────────────────────────────────────────┐
-│ ⚡ AI Systems & Sandboxed Runtimes           │  │ 🏎️ Reinforcement Learning                    │
+│ AI Systems & Sandboxed Runtimes              │  │ Reinforcement Learning                       │
 │ • Docker cgroups isolation & async workers   │  │ • Gymnasium-compatible 3D environments       │
 │ • Task scheduling, diff & permission gates   │  │ • PPO multi-process parallel policy training │
 └──────────────────────────────────────────────┘  └──────────────────────────────────────────────┘

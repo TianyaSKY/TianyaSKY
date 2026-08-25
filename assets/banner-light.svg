@@ -63,7 +63,7 @@
       font-family: 'JetBrains Mono', 'Plus Jakarta Sans', monospace;
       font-size: 12.5px;
       font-weight: 450;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.12em;
       fill: #5C6B7E;
       text-anchor: middle;
     }
@@ -153,11 +153,11 @@
     <!-- Quick Meta / Navigation Anchors -->
     <g transform="translate(750, 292)">
       <text x="0" y="0" class="meta-text">
-        <tspan fill="#2F6B8F" font-weight="600">🌐</tspan> tianyasky.github.io
+        <tspan fill="#1C2841" font-weight="600">HOMEPAGE</tspan> tianyasky.github.io
         <tspan fill="#C2822A" dx="18" font-size="10">◆</tspan>
-        <tspan dx="18" fill="#2F6B8F" font-weight="600">🐙</tspan> GitHub: TianyaSKY
+        <tspan dx="18" fill="#1C2841" font-weight="600">GITHUB</tspan> TianyaSKY
         <tspan fill="#C2822A" dx="18" font-size="10">◆</tspan>
-        <tspan dx="18" fill="#2F6B8F" font-weight="600">📫</tspan> tianyaguest@qq.com
+        <tspan dx="18" fill="#1C2841" font-weight="600">EMAIL</tspan> tianyaguest@qq.com
       </text>
     </g>
   </g>
