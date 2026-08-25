@@ -9,23 +9,6 @@ Focusing on **Computer Vision** (monocular geometric pose estimation, crowd dens
 
 ---
 
-### ◇ Research & Core Focus
-
-```text
-┌──────────────────────────────────────────────┐  ┌──────────────────────────────────────────────┐
-│ Computer Vision & Pose Estimation            │  │ LLM, Multi-Agent & RAG Workflows             │
-│ • Monocular pose estimation & PnP geometry   │  │ • 2D agent world simulation & memory streams │
-│ • Mass-conserved crowd counting (YOLO-PGMD)  │  │ • Hybrid RAG: Multi-query, RRF & Rerank      │
-└──────────────────────────────────────────────┘  └──────────────────────────────────────────────┘
-┌──────────────────────────────────────────────┐  ┌──────────────────────────────────────────────┐
-│ AI Systems & Sandboxed Runtimes              │  │ Reinforcement Learning                       │
-│ • Docker cgroups isolation & async workers   │  │ • Gymnasium-compatible 3D environments       │
-│ • Task scheduling, diff & permission gates   │  │ • PPO multi-process parallel policy training │
-└──────────────────────────────────────────────┘  └──────────────────────────────────────────────┘
-```
-
----
-
 ### ◇ Featured Projects
 
 | Project | Domain | Architecture & Methodology |
