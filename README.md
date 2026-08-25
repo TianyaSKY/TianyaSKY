@@ -46,18 +46,13 @@ Focusing on **Computer Vision** (monocular geometric pose estimation, crowd dens
 
 ---
 
-### ◇ Activity & Statistics
+### ◇ Contribution Activity
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=TianyaSKY&show_icons=true&hide_border=false&title_color=F1F5F9&text_color=94A3B8&icon_color=38BDF8&bg_color=0C111D&border_color=1E293B">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=TianyaSKY&show_icons=true&hide_border=false&title_color=1C2841&text_color=5C6B7E&icon_color=2F6B8F&bg_color=F5F1EA&border_color=E2EEF4">
-    <img alt="TianyaSKY GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=TianyaSKY&show_icons=true&hide_border=false&title_color=1C2841&text_color=5C6B7E&icon_color=2F6B8F&bg_color=F5F1EA&border_color=E2EEF4" height="165">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TianyaSKY&layout=compact&hide_border=false&title_color=F1F5F9&text_color=94A3B8&bg_color=0C111D&border_color=1E293B">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TianyaSKY&layout=compact&hide_border=false&title_color=1C2841&text_color=5C6B7E&bg_color=F5F1EA&border_color=E2EEF4">
-    <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TianyaSKY&layout=compact&hide_border=false&title_color=1C2841&text_color=5C6B7E&bg_color=F5F1EA&border_color=E2EEF4" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TianyaSKY/TianyaSKY/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TianyaSKY/TianyaSKY/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/TianyaSKY/TianyaSKY/output/github-contribution-grid-snake.svg" width="100%">
   </picture>
 </div>
 
